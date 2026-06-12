@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+.env
+
+# Workspace (per-project runtime state)
+.mcm/
+workspace/
+
+# IDE
+.idea/
+.vscode/
+
+# LaTeX build
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Jupyter
+.ipynb_checkpoints/
